@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="GameVault" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.gamevault.presentationLayer.controllers.MainApp" />
+    <option name="VM_PARAMETERS" value="--module-path &quot;D:\Proj\IDE\openjfx-26_windows-x64_bin-sdk\lib&quot; --add-modules javafx.controls,javafx.fxml" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <module name="GameVault" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
